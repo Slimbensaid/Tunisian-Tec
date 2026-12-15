@@ -7,25 +7,94 @@ body {
   color: #333;
 }
 
-header {
+.wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.site-header {
   border-bottom: 2px solid #eee;
   margin-bottom: 30px;
-  padding-bottom: 10px;
+  padding-bottom: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.site-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  gap: 16px;
+}
+
+.site-nav a {
+  color: #2c3e50;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.post-list-item a:hover,
+.post-nav a:hover {
+  text-decoration: underline;
 }
 
 .post {
   margin-bottom: 40px;
 }
 
-.post-title {
+.post-title,
+.page h1,
+.home h1 {
   color: #2c3e50;
   margin-bottom: 10px;
 }
 
 .post-meta {
-  color: #999;
+  color: #777;
   font-size: 0.9em;
   margin-bottom: 20px;
+}
+
+.post-list {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+}
+
+.post-list-item {
+  margin-bottom: 1.75rem;
+}
+
+.post-list-item a {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.post-list-item small {
+  display: block;
+  color: #777;
+  margin-top: 0.15rem;
+}
+
+.post-list-item p {
+  margin: 0.4rem 0 0;
+}
+
+.post-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid #eee;
+  margin-top: 40px;
+  padding-top: 20px;
 }
 
 pre {
@@ -39,4 +108,22 @@ code {
   background: #f5f5f5;
   padding: 2px 6px;
   border-radius: 3px;
+}
+
+pre code {
+  padding: 0;
+  background: transparent;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.site-footer {
+  border-top: 1px solid #eee;
+  margin-top: 50px;
+  padding-top: 20px;
+  color: #777;
+  font-size: 0.9em;
 }
