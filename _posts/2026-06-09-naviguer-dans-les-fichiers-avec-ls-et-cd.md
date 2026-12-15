@@ -1,9 +1,10 @@
 ---
+layout: post
 title: "Naviguer dans les fichiers avec ls et cd"
 date: 2026-06-09
 author: Slim Ben Said
 categories: [linux, débutant]
-layout: single
+description: "Apprends à te déplacer dans les dossiers Linux avec ls, cd, pwd et quelques exemples pratiques."
 ---
 
 Dans ce tutoriel, apprenez à naviguer avec deux commandes essentielles.
@@ -34,3 +35,6 @@ cd /                # aller à la racine
 
 Félicitations, vous savez naviguer !
 
+## Pour aller plus loin
+
+Découvre comment [gérer les permissions avec chmod]({% post_url 2026-06-11-gerer-les-permissions-avec-chmod %}).
