@@ -20,7 +20,7 @@ Le site est alors disponible sur http://localhost:4000.
 
 - `_posts/` : articles au format Markdown
 - `_layouts/` : gabarits HTML
-- `assets/css/custom.css` : styles personnalisés
+- `assets/css/style.css` : styles personnalisés
 - `.github/workflows/pages.yml` : build et déploiement automatiques sur GitHub Pages
 
 ## Publier un article
