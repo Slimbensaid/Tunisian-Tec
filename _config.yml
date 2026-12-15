@@ -1,10 +1,14 @@
 title: Tunisian Tec
-description: Tutoriels tech pour débutants
+description: Tutoriels tech simples et accessibles pour débutants, en français.
 author: Slim Ben Said
 baseurl: "/Tunisian-Tec"
-url: ""
+url: "https://slimbensaid.github.io"
+lang: fr
+timezone: Africa/Tunis
 markdown: kramdown
+encoding: utf-8
 theme: minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
