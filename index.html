@@ -1,17 +1,23 @@
 ---
 layout: default
-title: Tunisian Tec
+title: Accueil
 ---
 
 <div class="home">
-  <h1>Bienvenue sur Tunisian Tec</h1>
-  <p>Un blog de tutoriels tech pour débutants.</p>
-  <ul>
-    {% for post in site.posts %}
-      <li>
-        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        <small>{{ post.date | date: "%d %B %Y" }}</small>
-      </li>
-    {% endfor %}
-  </ul>
+  <h1>Tunisian Tec</h1>
+  <p>Des tutoriels tech simples et accessibles pour débutants, en français.</p>
+
+  {% if site.posts.size > 0 %}
+    <ul class="post-list">
+      {% for post in site.posts %}
+        <li class="post-list-item">
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          <small><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%d/%m/%Y' }}</time></small>
+          {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>Aucun article pour le moment.</p>
+  {% endif %}
 </div>
