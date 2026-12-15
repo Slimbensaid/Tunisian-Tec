@@ -7,7 +7,7 @@ layout: default
     <p class="post-meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d/%m/%Y' }}</time> · {{ page.categories | join: ', ' }}</p>
   </header>
   <div class="post-content">
-    {{ page.content }}
+    {{ content | append: '' }}
   </div>
   <nav class="post-nav" aria-label="Navigation">
     <a href="{{ '/' | relative_url }}">← Accueil</a>
