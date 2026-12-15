@@ -1,9 +1,10 @@
 ---
+layout: post
 title: "Gérer les permissions avec chmod"
 date: 2026-06-11
 author: Slim Ben Said
 categories: [linux, débutant]
-layout: single
+description: "Comprends les droits Linux et apprends à les modifier avec chmod, en notation numérique et symbolique."
 ---
 
 Modifier les permissions des fichiers sous Linux.
@@ -40,3 +41,6 @@ chmod g-w fichier
 
 Vous avez modifié les permissions !
 
+## Voir aussi
+
+Si besoin, révise à nouveau [comprendre le terminal Linux]({% post_url 2026-06-02-comprendre-le-terminal-linux %}).
